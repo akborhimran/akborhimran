@@ -128,6 +128,41 @@ figure:hover .port::after{transform:translate(16%,16%)}
 .also{margin-top:4px;font-weight:600}
 
 /* tiny lessons */
+/* work */
+#work{background:#0a2050}
+.kind{color:var(--sun);font-size:clamp(25px,2.6vw,34px);margin-top:clamp(34px,4vw,54px)}
+#work ul{list-style:none;padding:0;margin:0}
+#work h4{font:400 clamp(23px,2.1vw,28px)/1.15 var(--disp);margin:0;text-wrap:balance}
+.cov{position:relative;overflow:hidden;border-radius:26px;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.cov svg{display:block;width:100%;height:100%}
+.feat{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);background:#ffe6d2;color:var(--navy);border-radius:36px;overflow:hidden}
+.feat .cov{border-radius:0;min-height:400px}.feat .cov svg{position:absolute;inset:0}
+.ftx{padding:clamp(24px,3.2vw,44px)}.feat h4{font-size:clamp(32px,3.6vw,48px)!important}.ftx p{margin:8px 0 18px}
+.mods li{position:relative;padding:3px 0 3px 22px;line-height:1.4;break-inside:avoid}
+.mods li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--coral)}
+.mcol{columns:2;column-gap:22px;font-size:17px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,34px);margin-top:clamp(24px,3vw,38px)!important}
+.trio .cov{aspect-ratio:400/260;margin-bottom:18px}.trio .mods{margin-top:8px!important;color:var(--foam)}
+.trio>li:hover .cov{transform:translateY(-6px) rotate(-1deg)}
+.solo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:clamp(28px,3vw,40px)}.solo b{font:400 21px/1.2 var(--disp);margin-right:6px}.solo span{padding:9px 18px;border-radius:20px;background:#17386b;color:#fff;line-height:1.35}
+.film{margin-top:22px!important;background:var(--sun);color:var(--navy);border-radius:22px;padding:46px clamp(16px,2vw,28px) 50px!important;position:relative}
+.film::before,.film::after{content:"";position:absolute;left:18px;right:18px;height:16px;background:repeating-linear-gradient(90deg,#0a2050 0 22px,transparent 22px 44px)}
+.film::before{top:14px}.film::after{bottom:14px}
+.film .cov{border-radius:14px}.film p{margin-top:6px;line-height:1.45}
+.bar{position:absolute;left:14px;right:14px;bottom:12px;height:7px;border-radius:9px;background:rgb(12 35 71/.55);overflow:hidden}
+.bar::before{content:"";position:absolute;inset:0;border-radius:9px;background:#fff;transform-origin:left;animation:barplay 9s linear infinite}
+.film li:nth-child(2) .bar::before{animation-delay:-4s}.film li:nth-child(3) .bar::before{animation-delay:-6.500s}
+@keyframes barplay{from{transform:scaleX(.04)}}
+.peek{animation:peek 4.5s var(--d,0s) ease-in-out infinite alternate}@keyframes peek{to{transform:translateY(16px)}}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}
+.hopb{animation:hopb 3s ease-in-out infinite}@keyframes hopb{0%,60%,100%{transform:none}70%{transform:translateY(-12px)}80%{transform:none}88%{transform:translateY(-6px)}}
+.swing{animation:swing 2.6s ease-in-out infinite alternate}@keyframes swing{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.tip{transform-origin:200px 92px;animation:tip 4s ease-in-out infinite alternate}@keyframes tip{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.bob1,.bob2{animation:bobb 3.2s ease-in-out infinite alternate}.bob2{animation-delay:-1.6s}@keyframes bobb{to{transform:translateY(-10px)}}
+.chop{animation:chop 2.4s ease-in-out infinite}@keyframes chop{0%,50%,100%{transform:none}20%,70%{transform:translateY(34px)}35%{transform:translateY(8px)}}
+.nod{animation:nod 3.4s var(--d,0s) ease-in-out infinite alternate}@keyframes nod{to{transform:translateY(-7px)}}
+.spk{transform-box:fill-box;transform-origin:center;animation:spk 2.4s var(--d,0s) ease-in-out infinite}@keyframes spk{50%{transform:scale(.35);opacity:.4}}
+
 #try{background:linear-gradient(#0a2050,#081440)}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:clamp(24px,3vw,38px) 0 18px}
 .tabs button{min-height:50px;padding:8px 22px 8px 12px;display:flex;align-items:center;gap:11px;border:0;border-radius:999px;background:#1b3873;font-weight:600;cursor:pointer;transition:background .25s,color .25s}
@@ -174,9 +209,9 @@ input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;bac
 footer{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;margin:0 calc(var(--gut)*-1);padding:18px var(--gut) 26px;background:#02040f;font-size:16px;color:#c7d5ee}
 
 .off *,.off,.still *,.still *::before{animation-play-state:paused!important}
-@media(min-width:1081px){#lessons .wrap,#line .wrap,#try .wrap,#contact .wrap{padding-right:80px}}
+@media(min-width:1081px){#lessons .wrap,#line .wrap,#work .wrap,#try .wrap,#contact .wrap{padding-right:80px}}
 @media(max-width:1080px){
- #nav{top:auto;bottom:max(10px,env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(4,auto) 44px;border-radius:26px}
+ #nav{top:auto;bottom:max(10px,env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(5,auto) 44px;border-radius:26px}
  #gauge{position:relative;grid-column:1/-1;inset:auto;width:auto;height:34px;background:radial-gradient(circle,rgb(143 240 224/.55) 1.5px,transparent 2px) 0 50%/14px 4px repeat-x;background-clip:content-box;padding:0 74px 0 12px}
  #sub{right:auto;left:10px;top:2px;width:46px}#beam{display:none}
  #read{right:10px;top:7px;padding:0;background:none;box-shadow:none;font-size:15px}#read small{display:none}
@@ -186,11 +221,13 @@ footer{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:s
  #contact h2{padding-top:clamp(170px,27vw,270px)}.angler{right:7vw;top:clamp(44px,6vw,70px);width:clamp(210px,36vw,360px)}
 }
 @media(max-width:820px){
+ .feat{grid-template-columns:minmax(0,1fr)}.feat .cov{min-height:0;aspect-ratio:560/380}.trio{grid-template-columns:minmax(0,1fr)}.trio>li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:24px;grid-template-rows:auto 1fr}.trio .cov{grid-row:span 2;margin:0}
  .steps{grid-template-columns:minmax(0,1fr);gap:40px}.steps li,.steps li:nth-child(n){margin-top:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}.pic{margin:0}
  .steps li:nth-child(2) .pic{order:2}.path,.turtle{display:none}
  .stage{min-height:0;aspect-ratio:8/5.3}.panel{min-height:380px}.play{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
+ #nav{grid-template-columns:repeat(4,auto) 44px}#nav a[href="#lessons"]{display:none}.trio>li{display:block}.trio .cov{margin-bottom:16px}.trio{gap:32px}.feat{border-radius:28px}.mcol{font-size:16px;column-gap:14px}
  body{font-size:17px}h1 span{display:block;width:max-content}
  .steps li,.steps li:nth-child(n){display:block}.pic{margin-bottom:16px}
  .sunball{right:-30px;top:36px;width:170px}.acts .btn{flex:1 1 auto;padding-inline:18px}
@@ -217,7 +254,7 @@ footer{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:s
 
 <div id="beam" aria-hidden="true"></div>
 <nav id="nav" aria-label="Main"><div id="gauge" aria-hidden="true"><div id="sub"><svg viewBox="0 0 150 96"><path d="M82 14V3H66" stroke="#ffe6d2" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 32L68 12H96L102 32Z" fill="#d8452f"/><g class="prop"><path d="M141 30C150 38 150 50 141 56 132 50 132 38 141 30ZM141 56C150 64 150 76 141 82 132 76 132 64 141 56Z" fill="#ffd95c"/></g><path d="M120 34L138 26V86L120 78Z" fill="#b83722"/><path d="M10 58C10 34 38 26 72 26 106 26 130 40 134 56 130 74 106 88 72 88 38 88 10 80 10 58Z" fill="url(#hl)"/><path d="M26 42C44 31 78 30 100 36" stroke="#ffb9a6" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="58" cy="57" r="20" fill="#ffe6d2"/><circle cx="58" cy="57" r="14.500" fill="#0c2347"/><path d="M53 48.500L67 57 53 65.500Z" fill="#ffd95c"/><circle cx="96" cy="57" r="9" fill="#ffe6d2"/><circle cx="96" cy="57" r="5.500" fill="#0c2347"/><circle id="lamp" cx="15" cy="58" r="7" fill="#ffd95c"/></svg>
-</div><div id="read"><span id="m">0 m</span><small id="z">Surface</small></div></div><a href="#lessons">Lessons</a><a href="#subjects">Subjects</a><a href="#try">Try one</a><a href="#contact">Contact</a><button id="mo" aria-label="Pause animations" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="mop" d="M5 3H10V21H5ZM14 3H19V21H14Z"/></svg></button></nav>
+</div><div id="read"><span id="m">0 m</span><small id="z">Surface</small></div></div><a href="#lessons">Lessons</a><a href="#subjects">Subjects</a><a href="#work">Work</a><a href="#try">Try one</a><a href="#contact">Contact</a><button id="mo" aria-label="Pause animations" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="mop" d="M5 3H10V21H5ZM14 3H19V21H14Z"/></svg></button></nav>
 
 <main>
 <section id="top">
@@ -273,6 +310,25 @@ footer{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:s
 <figure><div class="port"><img data-w=".1" src="img/food.svg" alt="Drawing of a food safety checklist and a thermometer"></div><figcaption><h3>Food safety</h3><p>Contaminants, foodborne disease and food spoilage</p></figcaption></figure>
 </div>
 <p class="also">Also: electrical work.</p>
+</div></section>
+
+<section id="work"><div class="dots" aria-hidden="true"></div>
+<div class="wrap">
+<h2>Courses I have made</h2>
+<h3 class="kind">Interactive courses</h3>
+<article class="feat"><div class="cov"><svg viewBox="0 0 560 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a dog, a cat, a rabbit and a bird"><rect width="560" height="400" fill="#8ff0e0"/><circle cx="104" cy="92" r="46" fill="#fff6d6"/><path d="M0 250C120 196 240 240 330 214S500 190 560 220V400H0Z" fill="#39cbc2"/><path d="M352 118Q420 142 560 128" stroke="#0c7a78" stroke-width="9" fill="none" stroke-linecap="round"/><g class="hopb"><path d="M300 96C300 66 326 48 352 54 372 58 382 74 380 94L398 128 366 118C340 134 300 128 300 96Z" fill="#ff6b57"/><path d="M322 88C340 84 356 94 356 112 338 116 324 108 322 88Z" fill="#d8452f"/><path d="M302 84L280 92 302 100Z" fill="#ffd95c"/><circle cx="320" cy="78" r="5" fill="#0c2347"/></g><g class="peek" style="--d:0s"><path d="M34 330C30 232 64 176 122 176S214 232 210 330Z" fill="#f2b45c"/><path d="M122 180C108 214 110 244 92 268 78 290 84 330 122 330S166 290 152 268C134 244 136 214 122 180Z" fill="#ffe6d2"/><path d="M66 196C30 186 12 226 18 270 22 300 42 306 54 284 66 260 58 224 66 196ZM178 196C214 186 232 226 226 270 222 300 202 306 190 284 178 260 186 224 178 196Z" fill="#c97a2b"/><g class="blink"><circle cx="90" cy="246" r="9" fill="#0c2347"/><circle cx="154" cy="246" r="9" fill="#0c2347"/></g><path d="M103 276Q122 266 141 276 138 294 122 297 106 294 103 276Z" fill="#0c2347"/></g><g class="peek" style="--d:-1.3s"><path d="M232 330C226 262 236 222 240 186L272 214Q300 204 328 214L360 186C364 222 374 262 368 330Z" fill="#9aa8c7"/><path d="M247 204L268 222 250 236ZM353 204L332 222 350 236Z" fill="#ff9d8a"/><path d="M290 212V236M300 209V240M310 212V236" stroke="#6f7ea3" stroke-width="6" stroke-linecap="round"/><g class="blink"><circle cx="273" cy="268" r="8" fill="#0c2347"/><circle cx="327" cy="268" r="8" fill="#0c2347"/></g><path d="M292 286H308L300 296Z" fill="#ff6b57"/><path d="M262 292L232 286M262 302L234 306M338 292L368 286M338 302L366 306" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/></g><g class="peek" style="--d:-2.4s"><path d="M424 236C404 190 402 118 422 108S452 170 452 230ZM484 236C504 190 512 124 492 110S458 170 458 230Z" fill="#fff"/><path d="M430 218C418 184 416 136 424 130S442 178 443 216ZM478 218C492 184 498 142 490 132S468 178 467 216Z" fill="#ffb3a3"/><path d="M390 330C386 262 412 218 455 218S524 262 520 330Z" fill="#fff"/><g class="blink"><circle cx="430" cy="270" r="8" fill="#0c2347"/><circle cx="480" cy="270" r="8" fill="#0c2347"/></g><path d="M447 290H463L455 299Z" fill="#ff6b57"/><path d="M448 306H462V322H448Z" fill="#dbe7ee"/></g><path d="M0 326H560V400H0Z" fill="#ff6b57"/><path d="M0 326H560V340H0Z" fill="#ff8a75"/></svg></div><div class="ftx"><h4>Animal Care</h4><p>13 modules that learners click through at their own pace.</p><ul class="mods mcol"><li>Introduction to Animal Care</li><li>Animal Health</li><li>Animal Hygiene</li><li>Animal Nutrition</li><li>Animal First Aid</li><li>Animal Welfare</li><li>Dogs and Puppies</li><li>Kittens and Cats</li><li>Rabbits and Guinea Pigs</li><li>Birds</li><li>Horses</li><li>Reptiles</li><li>Ornamental Fish</li></ul></div></article>
+<ul class="trio">
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a shop front with a striped awning"><rect width="400" height="260" fill="#ffd95c"/><path d="M0 222H400V260H0Z" fill="#f5b93a"/><rect x="82" y="90" width="236" height="134" fill="#ffe6d2"/><rect x="98" y="130" width="126" height="70" rx="6" fill="#1f8fa8"/><path d="M112 200V172H138V200ZM150 200V156H172V200ZM184 200V178H210V200Z" fill="#8ff0e0"/><rect x="242" y="130" width="58" height="94" rx="6" fill="#0c2347"/><circle cx="290" cy="180" r="4" fill="#ffd95c"/><path d="M70 70H122V112A26 26 0 0 1 70 112Z" fill="#ff6b57"/><path d="M122 70H174V112A26 26 0 0 1 122 112Z" fill="#fff"/><path d="M174 70H226V112A26 26 0 0 1 174 112Z" fill="#ff6b57"/><path d="M226 70H278V112A26 26 0 0 1 226 112Z" fill="#fff"/><path d="M278 70H330V112A26 26 0 0 1 278 112Z" fill="#ff6b57"/><rect x="70" y="56" width="260" height="18" rx="6" fill="#0c2347"/><g class="swing" style="transform-origin:352px 92px"><path d="M352 92V108" stroke="#0c2347" stroke-width="4"/><path d="M330 122L352 104 374 122V168H330Z" fill="#fff"/><circle cx="352" cy="120" r="5" fill="#ffd95c"/><text x="352" y="156" font-size="26" text-anchor="middle" fill="#d8452f">£</text></g></svg></div><h4>Retail Management</h4><ul class="mods"><li>Retail strategy</li><li>Buying and merchandising</li><li>Retail pricing</li><li>Supply chain</li><li>Sales and the checkout</li></ul></li>
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a balance with a laptop on one side and a plant on the other"><rect width="400" height="260" fill="#ff9d8a"/><circle cx="200" cy="96" r="78" fill="#ffc3b2"/><path d="M192 92H208V222H192ZM146 218H254V234H146Z" fill="#0c2347"/><g class="tip"><path d="M84 92H316" stroke="#0c2347" stroke-width="12" stroke-linecap="round"/><path d="M96 92L58 166M96 92L134 166M304 92L266 166M304 92L342 166" stroke="#0c2347" stroke-width="4"/><path d="M46 164H146Q138 192 96 192T46 164ZM254 164H354Q346 192 304 192T254 164Z" fill="#ffd95c"/><rect x="70" y="124" width="54" height="36" rx="5" fill="#fff"/><path d="M60 160H134V166H60Z" fill="#dbe7ee"/><path d="M288 142H320L314 166H294Z" fill="#fff"/><path d="M304 142V112M304 128C286 126 280 114 282 104 298 104 304 114 304 128ZM304 122C304 106 312 98 326 98 326 112 318 122 304 122Z" stroke="#0c7a78" stroke-width="4" fill="#39cbc2"/></g><circle cx="200" cy="92" r="13" fill="#ffd95c"/></svg></div><h4>Managing Stress</h4><ul class="mods"><li>Personality and stress</li><li>Managing stress at work</li><li>Personal stress management</li><li>Work-life balance</li></ul></li>
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of two speech bubbles, one with an ear and one with a heart"><rect width="400" height="260" fill="#1f8fa8"/><circle cx="60" cy="236" r="84" fill="#1a7c93"/><circle cx="352" cy="40" r="70" fill="#1a7c93"/><g class="bob1"><path d="M70 42H196A24 24 0 0 1 220 66V136A24 24 0 0 1 196 160H118L82 192V160H70A24 24 0 0 1 46 136V66A24 24 0 0 1 70 42Z" fill="#fff"/><path d="M112 98C112 74 126 64 142 64S170 76 170 96C170 116 152 118 150 132 148 144 130 146 126 132M128 98C128 86 134 80 142 80S154 88 154 96C154 104 146 106 142 112" fill="none" stroke="#d8452f" stroke-width="8" stroke-linecap="round"/></g><g class="bob2"><path d="M222 108H334A22 22 0 0 1 356 130V188A22 22 0 0 1 334 210H326V238L296 210H222A22 22 0 0 1 200 188V130A22 22 0 0 1 222 108Z" fill="#ffd95c"/><path d="M278 190C244 168 248 136 266 136 274 136 278 144 278 148 278 144 284 136 292 136 310 136 312 168 278 190Z" fill="#ff6b57"/></g></svg></div><h4>Special Educational Needs</h4><ul class="mods"><li>SEN support</li><li>Communication and interaction</li><li>Sensory and physical needs</li><li>Working in partnership</li></ul></li>
+</ul>
+<p class="solo"><b>Single lessons</b><span>Apply Conditional Formatting</span><span>Theories and Models of Counselling (Part 1)</span></p>
+<h3 class="kind">Video courses</h3>
+<ul class="film trio">
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a chopping board with a tomato, leaves and a knife"><rect width="400" height="260" fill="#8ff0e0"/><rect x="60" y="70" width="280" height="150" rx="22" fill="#c97a2b"/><rect x="60" y="62" width="280" height="150" rx="22" fill="#f2b45c"/><circle cx="312" cy="137" r="10" fill="#8ff0e0"/><circle cx="142" cy="142" r="40" fill="#ff6b57"/><path d="M142 106L150 118 166 114 156 126 164 138 146 130 130 138 134 124 120 116 136 118Z" fill="#0c7a78"/><path d="M196 172A28 28 0 0 1 252 172Z" fill="#ff6b57"/><path d="M203 172A21 21 0 0 1 245 172Z" fill="#ffc3b2"/><g class="chop"><path d="M196 86H282Q276 112 240 112H196Z" fill="#fff"/><rect x="282" y="82" width="62" height="18" rx="9" fill="#0c2347"/></g></svg><i class="bar"></i></div><h4>Food Manager Certification and Training</h4><p>Pathogens, temperature control, hygiene, pest control and HACCP plans.</p></li>
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of three people in hard hats at a meeting"><rect width="400" height="260" fill="#263f92"/><rect x="120" y="24" width="160" height="70" rx="8" fill="#fff"/><path d="M140 62L154 74 176 44" stroke="#39cbc2" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M194 50H262M194 68H240" stroke="#c4d2dc" stroke-width="8" stroke-linecap="round"/><g class="nod" style="--d:0s"><path d="M32 260C32 188 56 170 90 170S148 188 148 260Z" fill="#ff6b57"/><circle cx="90" cy="136" r="34" fill="#c98b5e"/><path d="M52 128A38 38 0 0 1 128 128Z" fill="#ffd95c"/><path d="M82 88H98V128H82Z" fill="#f5b93a"/><rect x="44" y="124" width="92" height="10" rx="5" fill="#f5b93a"/><g class="blink"><circle cx="79" cy="146" r="4" fill="#0c2347"/><circle cx="101" cy="146" r="4" fill="#0c2347"/></g></g><g class="nod" style="--d:-1.1s"><path d="M142 260C142 200 166 182 200 182S258 200 258 260Z" fill="#39cbc2"/><circle cx="200" cy="148" r="34" fill="#f0c39c"/><path d="M162 140A38 38 0 0 1 238 140Z" fill="#ffd95c"/><path d="M192 100H208V140H192Z" fill="#f5b93a"/><rect x="154" y="136" width="92" height="10" rx="5" fill="#f5b93a"/><g class="blink"><circle cx="189" cy="158" r="4" fill="#0c2347"/><circle cx="211" cy="158" r="4" fill="#0c2347"/></g></g><g class="nod" style="--d:-2s"><path d="M252 260C252 188 276 170 310 170S368 188 368 260Z" fill="#ff9d8a"/><circle cx="310" cy="136" r="34" fill="#8a5a3c"/><path d="M272 128A38 38 0 0 1 348 128Z" fill="#ffd95c"/><path d="M302 88H318V128H302Z" fill="#f5b93a"/><rect x="264" y="124" width="92" height="10" rx="5" fill="#f5b93a"/><g class="blink"><circle cx="299" cy="146" r="4" fill="#0c2347"/><circle cx="321" cy="146" r="4" fill="#0c2347"/></g></g><path d="M0 226H400V260H0Z" fill="#1a2c6e"/></svg><i class="bar"></i></div><h4>Workplace Safety</h4><p>Seven modules, from the foundations to a project where learners create their own safety program.</p></li>
+<li><div class="cov"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a bucket of soapy water and a spray bottle"><rect width="400" height="260" fill="#ff6b57"/><path d="M0 206H400V260H0Z" fill="#d8452f"/><path d="M92 124H226L210 230H108Z" fill="#1f8fa8"/><path d="M84 112H234V132H84Z" fill="#8ff0e0"/><g fill="#fff"><circle cx="112" cy="106" r="19"/><circle cx="142" cy="96" r="25"/><circle cx="176" cy="102" r="21"/><circle cx="204" cy="108" r="16"/></g><path d="M268 136Q268 118 284 114V94H312V114Q328 118 328 136V230H268Z" fill="#ffd95c"/><path d="M276 68H322L330 82H318V96H278V82H262V72Z" fill="#0c2347"/><rect x="278" y="156" width="40" height="40" rx="8" fill="#fff"/><path d="M298 164C308 176 308 188 298 188S288 176 298 164Z" fill="#39cbc2"/><path class="spk" style="--d:0s" d="M56 50Q59.6 66.4 76 70 59.6 73.6 56 90 52.4 73.6 36 70 52.4 66.4 56 50Z" fill="#fff"/><path class="spk" style="--d:-0.9s" d="M238 43Q240.7 55.3 253 58 240.7 60.7 238 73 235.3 60.7 223 58 235.3 55.3 238 43Z" fill="#fff"/><path class="spk" style="--d:-1.6s" d="M362 102Q365.24 116.76 380 120 365.24 123.24 362 138 358.76 123.24 344 120 358.76 116.76 362 102Z" fill="#fff"/></svg><i class="bar"></i></div><h4>Introduction to the Cleaning Job</h4><p>The first module of a course on cleaning work.</p></li>
+</ul>
 </div></section>
 
 <section id="try"><div class="dots" aria-hidden="true"></div>
@@ -342,7 +398,7 @@ Q('.dots').forEach((b,k)=>b.innerHTML=Array.from({length:18},(_,i)=>`<i style="l
 $('eq').innerHTML=Array.from({length:40},(_,i)=>{const h=3+Math.abs(Math.sin(i*1.7)+Math.sin(i*.6))*5.500;return `<path d="M${30+i*9.300} ${249-h}V${249+h}" style="animation-delay:${-(i*.17%2.200).toFixed(2)}s"/>`}).join('');
 
 /* scroll: submarine, depth, parallax */
-const secs=['lessons','subjects','try','contact'].map($),links=Q('#nav a'),par=Q('[data-p]'),win=Q('[data-w]');
+const secs=['lessons','subjects','work','try','contact'].map($),links=Q('#nav a'),par=Q('[data-p]'),win=Q('[data-w]');
 const wide=matchMedia('(min-width:1081px)');let cur=0,raf=0,lastY=scrollY,tilt=0,marks=[];
 const top0=e=>e.getBoundingClientRect().top+scrollY;
 const measure=()=>{const h=innerHeight,w=document.querySelector('.water').getBoundingClientRect().top+scrollY;marks=[[Math.min(w+40,h*.98),0],[top0($('line'))+60,200],[top0($('try')),1000],[R.scrollHeight-h*.12,3700]]};
@@ -358,7 +414,7 @@ const frame=()=>{raf=0;const h=innerHeight,max=R.scrollHeight-h,goal=max>0?Math.
  document.body.classList.toggle('deep',d>=200);
  if(!calm.matches&&!R.classList.contains('still')){for(const e of par){const r=e.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<h)e.style.translate=`0 ${((r.top+r.height/2-h/2)*e.dataset.p).toFixed(1)}px`}
   for(const e of win){const r=e.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<h)e.style.translate=`0 ${(-6-6*Math.max(-1,Math.min(1,(r.top+r.height/2-h/2)/h*1.600))).toFixed(1)}%`}}
- let a=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<h*.5)a=i});if(max-scrollY<8)a=3;links.forEach((l,i)=>i==a?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
+ let a=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<h*.5)a=i});if(max-scrollY<8)a=secs.length-1;links.forEach((l,i)=>i==a?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
  if(Math.abs(goal-cur)>.0005||Math.abs(tilt)>.15)kick()};
 const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{measure();kick()});addEventListener('load',()=>{measure();kick()});
